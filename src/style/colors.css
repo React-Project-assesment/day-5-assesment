@@ -1,0 +1,11 @@
+/* Color palette for user avatars */
+:root {
+  --avatar-color-0: #e05b72;
+  --avatar-color-1: #1a73e8;
+  --avatar-color-2: #e0a85b;
+  --avatar-color-3: #5be0a8;
+  --avatar-color-4: #a85be0;
+  --avatar-color-5: #e05ba8;
+  --avatar-color-6: #5be0e0;
+  --avatar-color-7: #7ae05b;
+}
